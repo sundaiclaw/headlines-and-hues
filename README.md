@@ -74,4 +74,4 @@ Headlines & Hues turns a simple two-tile sketch into a playful AI product: one s
 - GitHub: https://github.com/sundaiclaw/headlines-and-hues
 
 Build on Sundai Club on March 30, 2026  
-Sundai Project: PENDING
+Sundai Project: https://www.sundai.club/projects/9bfb91ee-ddd5-4ffc-a9ee-ca1eeecd5f17

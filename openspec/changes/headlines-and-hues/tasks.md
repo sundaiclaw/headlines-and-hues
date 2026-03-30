@@ -1,0 +1,10 @@
+- [ ] 1. Create the two-tile app shell from the sketch
+- [ ] 1.1 Add a home screen with News and Gradient entry cards
+- [ ] 1.2 Add route-level screens for both experiences
+- [ ] 2. Implement the News AI flow
+- [ ] 2.1 Fetch recent headlines from a public RSS feed
+- [ ] 2.2 Generate an AI briefing with key themes and what to watch
+- [ ] 3. Implement the Gradient AI flow
+- [ ] 3.1 Turn a prompt or chosen headline into a palette and CSS gradient
+- [ ] 3.2 Render a visual gradient preview plus copyable color values
+- [ ] 4. Deploy, verify the AI path, and publish to Sundai
